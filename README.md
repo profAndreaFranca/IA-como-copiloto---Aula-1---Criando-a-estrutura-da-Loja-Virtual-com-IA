@@ -1,0 +1,1 @@
+# IA-como-copiloto---Aula-1---Criando-a-estrutura-da-Loja-Virtual-com-IA
